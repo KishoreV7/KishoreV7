@@ -63,23 +63,50 @@ capabilities through hands-on projects.
 
 ---
 
+
 ## 🛠️ Technical Stack
 
-### Cloud & Infrastructure
+### ☁️ Cloud & Infrastructure
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)
+[![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/azure/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)](https://docs.aws.amazon.com/)
+[![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)](https://learn.microsoft.com/en-us/microsoft-365/)
+[![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)](https://learn.microsoft.com/en-us/windows-server/)
 
-### Identity & Endpoint Security
+### 🔐 Identity & Endpoint Security
 
-![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
-![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge)
-![Active Directory](https://img.shields.io/badge/Active_Directory-003399?style=for-the-badge)
-![MFA](https://img.shields.io/badge/MFA-00897B?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/RBAC-00897B?style=for-the-badge)
-![PIM](https://img.shields.io/badge/PIM-00897B?style=for-the-badge)
+[![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/entra/)
+[![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/intune/)
+[![Active Directory](https://img.shields.io/badge/Active_Directory-003399?style=for-the-badge)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/)
+[![MFA](https://img.shields.io/badge/MFA-00897B?style=for-the-badge)](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-howitworks)
+[![RBAC](https://img.shields.io/badge/RBAC-00897B?style=for-the-badge)](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview)
+[![PIM](https://img.shields.io/badge/PIM-00897B?style=for-the-badge)](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/)
+
+### 💻 Programming & Technical Tools
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://docs.python.org/3/)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)](https://learn.microsoft.com/en-us/powershell/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://docs.kernel.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/doc)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://docs.github.com/)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)](https://code.visualstudio.com/docs)
+
+### 🛡️ Cybersecurity Tools & Lab Experience
+
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/docs/)
+[![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)](https://nmap.org/book/man.html)
+[![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge)](https://www.virtualbox.org/manual/)
+
+### 📖 Currently Developing
+
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/azure/sentinel/)
+[![Defender XDR](https://img.shields.io/badge/Microsoft_Defender_XDR-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/defender-xdr/)
+[![KQL](https://img.shields.io/badge/KQL-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/kusto/query/)
+[![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://developer.hashicorp.com/terraform/docs)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://docs.github.com/en/actions)
+
+---
+
 
 ### Programming & Technical Tools
 
